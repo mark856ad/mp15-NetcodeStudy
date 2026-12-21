@@ -930,11 +930,11 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: 4d3c204c-8332-4246-b2f5-7ea49a2268d9
+  cloudProjectId: 3b04d58e-550e-4c25-8ec5-d5ba5fea8964
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: NetworkStudy
-  organizationId: jade16work
+  projectName: NetworkStudy (1)
+  organizationId: pkoj0328_unity
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}

@@ -137,6 +137,8 @@ GameObject:
   - component: {fileID: -2923191137539547064}
   - component: {fileID: -7707582438619169436}
   - component: {fileID: 8618603324806920491}
+  - component: {fileID: 5839143934101647148}
+  - component: {fileID: 8893972699047981754}
   m_Layer: 0
   m_Name: PlayerCharacter
   m_TagString: Untagged
@@ -160,6 +162,7 @@ Transform:
   - {fileID: 7117635967554841200}
   - {fileID: 650403041680624414}
   - {fileID: 1241656952262862109}
+  - {fileID: 2130147863496726945}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!136 &101011351056617202
@@ -316,6 +319,66 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &5839143934101647148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2827520926265106202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e8ee6c40fd2d6a4c85d6c2db307988e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAttack
+  ShowTopMostFoldoutHeaderGroup: 1
+  _fireCooldown: 1
+  _attackAction: {fileID: -1446228273110054298, guid: b688c4ff603c9d74883f9fee3cf7e175, type: 3}
+  _projectilePrefab: {fileID: 2494203413669660905, guid: 64ebe112079f5c44b88bfcfe7b55ff22, type: 3}
+  _muzzleTransform: {fileID: 2130147863496726945}
+--- !u!114 &8893972699047981754
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2827520926265106202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e0ad75630f169840b896f3c4ab9f1f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHitEffect
+--- !u!1 &3639773842082587007
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2130147863496726945}
+  m_Layer: 0
+  m_Name: _muzzlePoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2130147863496726945
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3639773842082587007}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.16, z: 0.84}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1113096289885388301}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5428146720322885334
 GameObject:
   m_ObjectHideFlags: 0
